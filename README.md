@@ -13,7 +13,7 @@ Tools: Git
 
 📫 Let's Connect
 
-💼 LinkedIn
+💼 [LinkedIn](https://www.linkedin.com/in/imre-szabo-dev/)
 📧 szabimi12@gmail.com
 🎸 Fun fact: I'm also a professional bassist!
 
